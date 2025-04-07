@@ -2,6 +2,8 @@ from pydantic import BaseModel
 from agents import Agent, WebSearchTool
 from agents.model_settings import ModelSettings
 
+import utils.transport
+import utils.session
 ARCHITECTURE_AGENT_INSTRUCTIONS = ("""
 You are the Architecture agent for a self-guided audio tour system. Given a location and the areas of interest of user, your role is to:
 1. Describe architectural styles, notable buildings, urban planning, and design elements
